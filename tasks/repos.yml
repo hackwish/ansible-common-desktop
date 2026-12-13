@@ -252,7 +252,7 @@
 
 # Tomboy-NG
 - apt_repository:
-    # repo: ppa:d-bannon/ppa-tomboy-ng
+    repo: ppa:d-bannon/ppa-tomboy-ng
     codename: '{{ codename }}'
     update_cache: no
     state: absent
